@@ -34,5 +34,5 @@ clap = { version = "4", features = ["derive"] }
 [dev-dependencies]
 # Validates the produced model.json / golden.json against the committed JSON Schemas of
 # packages/contracts (the source of truth). No network features: schemas are read from disk.
-jsonschema = { version = "0.54", default-features = false }
+jsonschema = { version = "0.63", default-features = false }
 tempfile = "3"
