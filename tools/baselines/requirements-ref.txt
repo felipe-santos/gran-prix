@@ -3,4 +3,4 @@
 #   python3 tools/baselines/u2/run_u2.py --data-dir data/wcxb --reference
 trafilatura==2.0.0
 readability-lxml==0.9
-lxml_html_clean==0.4.6
+lxml_html_clean==0.4.7
